@@ -1,132 +1,146 @@
 <!DOCTYPE HTML>
+<!--
+	Future Imperfect by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Single - Future Imperfect by HTML5 UP</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+	</head>
+	<body class="single is-preload">
 
-<!-- Future Imperfect by HTML5 UP | html5up.net | @ajlkn
-     Free for personal and commercial use under the CCA 3.0 license (html5up.net/license) -->
-<html lang="en">
-<head>
-<title>Aynslie Lin | Engineering Portfolio</title>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<link href="assets/css/main.css" rel="stylesheet"/>
-<style>
-        #intro .profile-photo { width: 160px; max-width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: 4px; display: block; margin: 0 0 1.5em; }
-        .project-photo { display: block; margin-bottom: 2em; }
-        .project-photo img { display: block; width: 100%; max-height: 480px; object-fit: contain; }
-        .photo-placeholder { padding: 2em 1em; min-height: 120px; display: grid; place-items: center; background: #f4f4f4; border: 1px dashed #ccc; color: #666; text-align: center; margin-bottom: 2em; }
-        .project-tags { font-size: .85em; color: #646464; }
-        #main, #about, #contact, .post { scroll-margin-top: 5em; }
-        @media screen and (max-width: 1280px) { #intro .profile-photo { margin: 0 auto 1.5em; } }
-    </style>
-</head>
-<body class="is-preload">
-<div id="wrapper">
-<!-- Header -->
-<header id="header">
-<h1><a href="index.html">Aynslie Lin</a></h1>
-<nav class="links"><ul>
-<li><a href="#main">Projects</a></li>
-<li><a href="#about">About</a></li>
-<li><a href="https://github.com/Aynslielin">GitHub</a></li>
-<li><a href="https://linkedin.com/in/hsin-wei-lin">LinkedIn</a></li>
-</ul></nav>
-<nav class="main"><ul><li class="menu"><a class="fa-bars" href="#menu">Menu</a></li></ul></nav>
-</header>
-<!-- Mobile menu -->
-<section id="menu"><section><ul class="links">
-<li><a href="#main"><h3>Projects</h3><p>Selected engineering work</p></a></li>
-<li><a href="#about"><h3>About</h3><p>Background and technical interests</p></a></li>
-<li><a href="https://github.com/Aynslielin"><h3>GitHub</h3></a></li>
-<li><a href="https://linkedin.com/in/hsin-wei-lin"><h3>LinkedIn</h3></a></li>
-</ul></section></section>
-<!-- Main -->
-<div id="main">
-     <article class="post" id="dining-robot"><header>
-          <div class="title"><h2>Autonomous Dining Service Robot</h2><p>Funded Undergraduate Research · Jul 2025 – Feb 2026</p>
-          </div></header><div class="project-photo">
-          <img
-               src="https://aynslielin.github.io/images/Autonomous_Dining_Service_Robot.jpg"
-               alt="Autonomous Dining Service Robot"
-               style="width: 100%; height: auto; display: block;"
-          />
-          </div><p><strong>Research funding:</strong> National Science and Technology Council, Taiwan</p>
-          <p>Implemented vision-based proportional control on a Jetson Orin Nano for automatic plate-pickup alignment. Developed a custom YOLOv8 dataset of 295 images to address angled-camera detection failures, redesigned the pickup mechanism to avoid center-of-gravity shifts, and used ArUco markers for delivery positioning.</p>
-          <p class="project-tags"><strong>Technologies:</strong> Jetson Orin Nano · Python · YOLOv8 · OpenCV · SolidWorks · ArUco</p></article>
-     
-     <article class="post" id="self-driving-car"><header>
-          <div class="title"><h2>The Self-Driving Car</h2><p>UW Coursework · Sep 2026 – Present</p>
-          </div></header><p>Implemented low-variance particle resampling using NumPy for particle-filter-based vehicle localization. Implemented and tuned a PD controller for trajectory tracking across simulated reference paths.</p>
-          <p class="project-tags"><strong>Technologies:</strong> Python · NumPy · ROS · RViz · PD Control</p>
-     
-     </article><article class="post" id="fpga"><header>
-          <div class="title"><h2>Digital System Design with FPGA</h2><p>UW Coursework · Sep 2026 – Present</p>
-          </div></header><p>Implemented combinational and sequential logic on a Terasic DE1-SoC, including a binary search circuit using on-chip RAM and an ASMD. Used Quartus Prime for synthesis and programming and ModelSim for RTL simulation and waveform analysis.</p>
-          <p class="project-tags"><strong>Technologies:</strong> Verilog · SystemVerilog · RTL · DE1-SoC · Quartus · ModelSim</p>
-     
-     </article><article class="post" id="cnc-plotter"><header>
-          <div class="title"><h2>Intelligent CNC Plotter Machine</h2><p>Summer Practical Learning Program · Jul 2025 – Aug 2025</p>
-          </div></header><div class="project-photo">
-               <img alt="Intelligent CNC Plotter Machine" 
-                    src="images/Intelligent_CNC_Plotter_Machine.jpg"/>
-          </div><p>Redesigned a lead-screw support as a bolt-fastened two-piece structure for non-destructive disassembly and easier adjustments. Integrated stepper motors and A4988 drivers with Arduino-based GRBL control. Collaborated on evaluating image-to-anime models before selecting the Gemini API.</p>
-          <p class="project-tags"><strong>Technologies:</strong> Python · SolidWorks · Arduino UNO · GRBL · G-code · A4988</p>
-          <footer><ul class="actions"><li><a class="button" href="https://github.com/Aynslielin/Intelligent-CNC-Plotter-Machine">GitHub Repository</a></li></ul></footer>
-     
-     </article><article class="post" id="ai-doorbell"><header>
-          <div class="title"><h2>Artificial Intelligence Doorbell</h2><p>Undergraduate Coursework · Feb 2024 – Jun 2024</p>
-          </div></header><div class="project-photo"><img alt="Artificial Intelligence Doorbell" loading="lazy" src="images/ai-doorbell.jpg"/>
-          </div><p>Configured RTSP streaming on an AMB82-mini alongside existing face-recognition functionality. Integrated detected-face image transfer with Google Apps Script and Google Drive, and automated LINE notifications using IFTTT.</p>
-          <p class="project-tags"><strong>Technologies:</strong> C · AMB82-mini · Arduino IDE · RTSP · Google Apps Script · IFTTT</p>
-          <footer><ul class="actions"><li><a class="button" href="https://github.com/Aynslielin/Artificial-Intelligence-Doorbell">GitHub Repository</a></li></ul></footer>
-     
-     </article><article class="post" id="mobile-robot"><header>
-          <div class="title"><h2>Omnidirectional Mobile Robot</h2><p>Additional Engineering Project</p>
-          </div></header><div class="project-photo"><img alt="Omnidirectional Mobile Robot" loading="lazy" src="images/mobile-robot.jpg"/>
-          </div><p>Developed a smartphone-controlled omnidirectional mobile platform using an Arduino Mega, Bluetooth communication and PWM motor control. Mecanum wheels enable motion in multiple directions.</p>
-          <p class="project-tags"><strong>Technologies:</strong> Arduino Mega · UART · PWM · Bluetooth · Mecanum Wheels</p>
-          <footer><ul class="actions"><li><a class="button" href="https://github.com/Aynslielin/Omnidirectional-Mobile-Robot-Platform">GitHub Repository</a></li></ul></footer>
-     </article></div>
-<!-- Sidebar -->
-<section id="sidebar">
-<section id="intro"><img alt="Portrait of Aynslie Lin" 
-                         class="profile-photo" 
-                         src="images/Profile_Aynslie.JPG"/>
-<!-- Add profile photo here after uploading images/profile.jpg -->
-<header>
-<h2>Aynslie Lin</h2>
-<p>M.S. Electrical &amp; Computer Engineering<br/>University of Washington<br/>Seattle, WA</p>
-</header>
-</section>
-<section class="blurb" id="about">
-<h2>About Me</h2>
-<p>I am a master’s student in Electrical and Computer Engineering at the University of Washington, with a bachelor’s degree in Electrical Engineering from National Taiwan Ocean University. My interests lie at the intersection of robotics, embedded systems, digital hardware design, and motion control. I enjoy translating engineering concepts into functional systems through design, implementation, testing, and iterative improvement.</p>
-<h2>Technical Interests</h2>
-<ul>
-<li>Robotics Hardware</li>
-<li>Embedded Systems</li>
-<li>Mechatronics</li>
-<li>Sensors and Motion Control</li>
-<li>Hardware Integration and Testing</li>
-<li>FPGA and Digital Hardware Design</li></ul>
-</section><section id="education"><h2>Education</h2><p><strong>University of Washington</strong><br/>M.S. in Electrical and Computer Engineering<br/>Expected June 2028 · Seattle, WA</p><p><strong>National Taiwan Ocean University</strong><br/>B.S. in Electrical Engineering<br/>June 2026 · GPA: 3.6</p></section><section id="skills"><h2>Technical Skills</h2><p><strong>Programming</strong><br/>C/C++, Python, MATLAB, SystemVerilog</p><p><strong>Embedded Systems</strong><br/>Arduino, ARM Cortex-M4F, UART, SPI, PWM, GPIO, ADC</p><p><strong>Hardware &amp; Design</strong><br/>SolidWorks, Oscilloscope, OrCAD, PSpice</p><p><strong>Tools &amp; Frameworks</strong><br/>Linux, Git, Quartus, ModelSim, ROS, OpenCV, YOLOv8, GRBL</p></section>
-<section>
-<h2>Selected Projects</h2>
-<ul class="posts"><li><article><header><h3><a href="#dining-robot">Autonomous Dining Service Robot</a></h3></header></article></li><li><article><header><h3><a href="#self-driving-car">The Self-Driving Car</a></h3></header></article></li><li><article><header><h3><a href="#fpga">Digital System Design with FPGA</a></h3></header></article></li><li><article><header><h3><a href="#cnc-plotter">Intelligent CNC Plotter Machine</a></h3></header></article></li><li><article><header><h3><a href="#ai-doorbell">Artificial Intelligence Doorbell</a></h3></header></article></li><li><article><header><h3><a href="#mobile-robot">Omnidirectional Mobile Robot</a></h3></header></article></li></ul>
-</section>
-<section id="footer">
-<h2 id="contact">Connect</h2>
-<ul class="icons">
-<li><a class="icon brands fa-github" href="https://github.com/Aynslielin"><span class="label">GitHub</span></a></li>
-<li><a class="icon brands fa-linkedin" href="https://linkedin.com/in/hsin-wei-lin"><span class="label">LinkedIn</span></a></li>
-</ul>
-<p class="copyright">© 2026 Aynslie Lin. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
-</section>
-</section>
-</div>
-<!-- Scripts -->
-<script src="assets/js/jquery.min.js"></script>
-<script src="assets/js/browser.min.js"></script>
-<script src="assets/js/breakpoints.min.js"></script>
-<script src="assets/js/util.js"></script>
-<script src="assets/js/main.js"></script>
-</body>
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header">
+						<h1><a href="index.html">Future Imperfect</a></h1>
+						<nav class="links">
+							<ul>
+								<li><a href="#">Lorem</a></li>
+								<li><a href="#">Ipsum</a></li>
+								<li><a href="#">Feugiat</a></li>
+								<li><a href="#">Tempus</a></li>
+								<li><a href="#">Adipiscing</a></li>
+							</ul>
+						</nav>
+						<nav class="main">
+							<ul>
+								<li class="search">
+									<a class="fa-search" href="#search">Search</a>
+									<form id="search" method="get" action="#">
+										<input type="text" name="query" placeholder="Search" />
+									</form>
+								</li>
+								<li class="menu">
+									<a class="fa-bars" href="#menu">Menu</a>
+								</li>
+							</ul>
+						</nav>
+					</header>
+
+				<!-- Menu -->
+					<section id="menu">
+
+						<!-- Search -->
+							<section>
+								<form class="search" method="get" action="#">
+									<input type="text" name="query" placeholder="Search" />
+								</form>
+							</section>
+
+						<!-- Links -->
+							<section>
+								<ul class="links">
+									<li>
+										<a href="#">
+											<h3>Lorem ipsum</h3>
+											<p>Feugiat tempus veroeros dolor</p>
+										</a>
+									</li>
+									<li>
+										<a href="#">
+											<h3>Dolor sit amet</h3>
+											<p>Sed vitae justo condimentum</p>
+										</a>
+									</li>
+									<li>
+										<a href="#">
+											<h3>Feugiat veroeros</h3>
+											<p>Phasellus sed ultricies mi congue</p>
+										</a>
+									</li>
+									<li>
+										<a href="#">
+											<h3>Etiam sed consequat</h3>
+											<p>Porta lectus amet ultricies</p>
+										</a>
+									</li>
+								</ul>
+							</section>
+
+						<!-- Actions -->
+							<section>
+								<ul class="actions stacked">
+									<li><a href="#" class="button large fit">Log In</a></li>
+								</ul>
+							</section>
+
+					</section>
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- Post -->
+							<article class="post">
+								<header>
+									<div class="title">
+										<h2><a href="#">Magna sed adipiscing</a></h2>
+										<p>Lorem ipsum dolor amet nullam consequat etiam feugiat</p>
+									</div>
+									<div class="meta">
+										<time class="published" datetime="2015-11-01">November 1, 2015</time>
+										<a href="#" class="author"><span class="name">Jane Doe</span><img src="images/avatar.jpg" alt="" /></a>
+									</div>
+								</header>
+								<span class="image featured"><img src="images/pic01.jpg" alt="" /></span>
+								<p>Mauris neque quam, fermentum ut nisl vitae, convallis maximus nisl. Sed mattis nunc id lorem euismod placerat. Vivamus porttitor magna enim, ac accumsan tortor cursus at. Phasellus sed ultricies mi non congue ullam corper. Praesent tincidunt sed tellus ut rutrum. Sed vitae justo condimentum, porta lectus vitae, ultricies congue gravida diam non fringilla.</p>
+								<p>Nunc quis dui scelerisque, scelerisque urna ut, dapibus orci. Sed vitae condimentum lectus, ut imperdiet quam. Maecenas in justo ut nulla aliquam sodales vel at ligula. Sed blandit diam odio, sed fringilla lectus molestie sit amet. Praesent eu tortor viverra lorem mattis pulvinar feugiat in turpis. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Fusce ullamcorper tellus sit amet mattis dignissim. Phasellus ut metus ligula. Curabitur nec leo turpis. Ut gravida purus quis erat pretium, sed pellentesque massa elementum. Fusce vestibulum porta augue, at mattis justo. Integer sed sapien fringilla, dapibus risus id, faucibus ante. Pellentesque mattis nunc sit amet tortor pellentesque, non placerat neque viverra. </p>
+								<footer>
+									<ul class="stats">
+										<li><a href="#">General</a></li>
+										<li><a href="#" class="icon solid fa-heart">28</a></li>
+										<li><a href="#" class="icon solid fa-comment">128</a></li>
+									</ul>
+								</footer>
+							</article>
+
+					</div>
+
+				<!-- Footer -->
+					<section id="footer">
+						<ul class="icons">
+							<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
+							<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
+							<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
+							<li><a href="#" class="icon solid fa-rss"><span class="label">RSS</span></a></li>
+							<li><a href="#" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
+						</ul>
+						<p class="copyright">&copy; Untitled. Design: <a href="http://html5up.net">HTML5 UP</a>. Images: <a href="http://unsplash.com">Unsplash</a>.</p>
+					</section>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
 </html>
