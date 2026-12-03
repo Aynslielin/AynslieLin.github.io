@@ -1,13 +1,14 @@
 <!DOCTYPE HTML>
+
 <!-- Future Imperfect by HTML5 UP | html5up.net | @ajlkn
      Free for personal and commercial use under the CCA 3.0 license (html5up.net/license) -->
 <html lang="en">
 <head>
-    <title>Aynslie Lin | Engineering Portfolio</title>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="stylesheet" href="assets/css/main.css" />
-    <style>
+<title>Aynslie Lin | Engineering Portfolio</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link href="assets/css/main.css" rel="stylesheet"/>
+<style>
         #intro .profile-photo { width: 160px; max-width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: 4px; display: block; margin: 0 0 1.5em; }
         .project-photo { display: block; margin-bottom: 2em; }
         .project-photo img { display: block; width: 100%; max-height: 480px; object-fit: contain; }
@@ -19,127 +20,60 @@
 </head>
 <body class="is-preload">
 <div id="wrapper">
-    <!-- Header -->
-    <header id="header">
-        <h1><a href="index.html">Aynslie Lin</a></h1>
-        <nav class="links"><ul>
-            <li><a href="#main">Projects</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="https://github.com/Aynslielin">GitHub</a></li>
-            <li><a href="https://linkedin.com/in/hsin-wei-lin">LinkedIn</a></li>
-        </ul></nav>
-        <nav class="main"><ul><li class="menu"><a class="fa-bars" href="#menu">Menu</a></li></ul></nav>
-    </header>
-    <!-- Mobile menu -->
-    <section id="menu"><section><ul class="links">
-        <li><a href="#main"><h3>Projects</h3><p>Selected engineering work</p></a></li>
-        <li><a href="#about"><h3>About</h3><p>Background and technical interests</p></a></li>
-        <li><a href="https://github.com/Aynslielin"><h3>GitHub</h3></a></li>
-        <li><a href="https://linkedin.com/in/hsin-wei-lin"><h3>LinkedIn</h3></a></li>
-    </ul></section></section>
-    <!-- Main -->
-    <div id="main">
-        <!-- Project 01 -->
-        <article class="post" id="dining-robot">
-            <header><div class="title">
-                <h2>Autonomous Dining Service Robot</h2>
-                <p>Robotics · Mechanical Design · Vision Control</p>
-            </div></header>
-            <!-- Replace the placeholder below after uploading images/dining-robot.jpg -->
-            <div class="project-photo">
-                 <img
-                      src="images/Autonomous_Dining_Service_Robot.jpg"
-                      alt="Autonomous Dining Service Robot Prototype"
-                      loading="lazy" 
-                  />
-            </div>
-            <p>A mobile robotics research project supported by Taiwan’s National Science and Technology Council. My work included redesigning the tray-handling mechanism and integrating camera-based tray localization with proportional motion control on a Mecanum-wheel platform.</p>
-            <p class="project-tags"><strong>Technologies:</strong> Jetson Orin Nano · SolidWorks · Python · YOLOv8 · OpenCV · ArUco</p>
-        </article>
-        <!-- Project 02 -->
-        <article class="post" id="cnc-plotter">
-            <header><div class="title">
-                <h2>Intelligent CNC Plotter</h2>
-                <p>Mechatronics · CAD · Motion Control</p>
-            </div></header>
-            <!-- Replace the placeholder below after uploading images/cnc-plotter.jpg -->
-            <div class="project-photo">
-                 <img
-                      src="images/Intelligent_CNC_Plotter_Machine.jpg"
-                      alt="Intelligent CNC PLotter Machine Prototype"
-                      loading="lazy" 
-                  />
-            </div>
-            <p>Redesigned a one-piece, glue-fixed lead-screw support into a two-piece, screw-fastened assembly to allow disassembly and adjustment. The project integrates Arduino-based GRBL control, G-code, stepper motors and motor drivers.</p>
-            <p class="project-tags"><strong>Technologies:</strong> SolidWorks · Arduino UNO · GRBL · G-code · A4988</p>
-        </article>
-        <!-- Project 03 -->
-        <article class="post" id="mobile-robot">
-            <header><div class="title">
-                <h2>Omnidirectional Mobile Robot</h2>
-                <p>Embedded Systems · Motor Control</p>
-            </div></header>
-            <!-- Replace the placeholder below after uploading images/mobile-robot.jpg -->
-            <div class="photo-placeholder">Project photo coming soon</div>
-            <p>Developed a smartphone-controlled omnidirectional mobile platform using an Arduino Mega, Bluetooth communication and PWM motor control. Mecanum wheels enable motion in multiple directions.</p>
-            <p class="project-tags"><strong>Technologies:</strong> Arduino Mega · UART · PWM · Bluetooth · Mecanum Wheels</p>
-        </article>
-        <!-- Project 04 -->
-        <article class="post" id="ai-doorbell">
-            <header><div class="title">
-                <h2>Artificial Intelligence Doorbell</h2>
-                <p>Embedded Vision · IoT</p>
-            </div></header>
-            <!-- Replace the placeholder below after uploading images/ai-doorbell.jpg -->
-            <div class="photo-placeholder">Project photo coming soon</div>
-            <p>A team project integrating an AMB82-mini camera platform with face detection, image capture and cloud-based visitor notifications.</p>
-            <p class="project-tags"><strong>Technologies:</strong> AMB82-mini · Arduino · Wi-Fi · Google Apps Script · IFTTT</p>
-            <footer><ul class="actions"><li><a class="button" href="https://github.com/Aynslielin/Artificial-Intelligence-Doorbell">GitHub Repository</a></li></ul></footer>
-        </article>
-    </div>
-    <!-- Sidebar -->
-    <section id="sidebar">
-        <section id="intro">
-            <img     src="images/Profile_Aynslie.JPG"     alt="Portrait of Aynslie Lin"     class="profile-photo" />
-            <header>
-                <h2>Aynslie Lin</h2>
-                <p>M.S. Electrical &amp; Computer Engineering<br />University of Washington<br />Seattle, WA</p>
-            </header>
-        </section>
-        <section class="blurb" id="about">
-            <h2>About Me</h2>
-            <p>I am currently a master's student in Electrical and Computer Engineering at the University of Washington.
-
-My interests lie at the intersection of robotics, embedded systems, digital hardware design, and motion control. My engineering experience includes vision-based robotic control, FPGA-based digital system design, autonomous vehicle localization, mechanical prototyping, and hardware-software integration.
-
-I enjoy translating engineering concepts into functional systems through design, implementation, testing, and iterative improvement.</p>
-            <h2>Technical Interests</h2>
-            <ul>
-                <li>Robotics Hardware</li>
-                <li>Embedded Systems</li>
-                <li>Mechatronics</li>
-                <li>Sensors and Motion Control</li>
-                <li>Hardware Integration and Testing</li>
-            </ul>
-        </section>
-        <section>
-            <h2>Selected Projects</h2>
-            <ul class="posts">
-                <li><article><header><h3><a href="#dining-robot">Autonomous Dining Service Robot</a></h3></header></article></li>
-                <li><article><header><h3><a href="#cnc-plotter">Intelligent CNC Plotter</a></h3></header></article></li>
-                <li><article><header><h3><a href="#mobile-robot">Omnidirectional Mobile Robot</a></h3></header></article></li>
-                <li><article><header><h3><a href="#ai-doorbell">Artificial Intelligence Doorbell</a></h3></header></article></li>
-            </ul>
-        </section>
-        <section id="footer">
-            <h2 id="contact">Connect</h2>
-            <ul class="icons">
-                <li><a href="https://github.com/Aynslielin" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-                <li><a href="https://linkedin.com/in/hsin-wei-lin" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
-            </ul>
-            <p class="copyright">&copy; 2026 Aynslie Lin. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
-        </section>
-    </section>
+<!-- Header -->
+<header id="header">
+<h1><a href="index.html">Aynslie Lin</a></h1>
+<nav class="links"><ul>
+<li><a href="#main">Projects</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="https://github.com/Aynslielin">GitHub</a></li>
+<li><a href="https://linkedin.com/in/hsin-wei-lin">LinkedIn</a></li>
+</ul></nav>
+<nav class="main"><ul><li class="menu"><a class="fa-bars" href="#menu">Menu</a></li></ul></nav>
+</header>
+<!-- Mobile menu -->
+<section id="menu"><section><ul class="links">
+<li><a href="#main"><h3>Projects</h3><p>Selected engineering work</p></a></li>
+<li><a href="#about"><h3>About</h3><p>Background and technical interests</p></a></li>
+<li><a href="https://github.com/Aynslielin"><h3>GitHub</h3></a></li>
+<li><a href="https://linkedin.com/in/hsin-wei-lin"><h3>LinkedIn</h3></a></li>
+</ul></section></section>
+<!-- Main -->
+<div id="main"><article class="post" id="dining-robot"><header><div class="title"><h2>Autonomous Dining Service Robot</h2><p>Funded Undergraduate Research · Jul 2025 – Feb 2026</p></div></header><div class="project-photo"><img alt="Autonomous Dining Service Robot" loading="lazy" src="images/dining-robot.jpg"/></div><p><strong>Research funding:</strong> National Science and Technology Council, Taiwan</p><p>Implemented vision-based proportional control on a Jetson Orin Nano for automatic plate-pickup alignment. Developed a custom YOLOv8 dataset of 295 images to address angled-camera detection failures, redesigned the pickup mechanism to avoid center-of-gravity shifts, and used ArUco markers for delivery positioning.</p><p class="project-tags"><strong>Technologies:</strong> Jetson Orin Nano · Python · YOLOv8 · OpenCV · SolidWorks · ArUco</p></article><article class="post" id="self-driving-car"><header><div class="title"><h2>The Self-Driving Car</h2><p>UW Coursework · Sep 2026 – Present</p></div></header><p>Implemented low-variance particle resampling using NumPy for particle-filter-based vehicle localization. Implemented and tuned a PD controller for trajectory tracking across simulated reference paths.</p><p class="project-tags"><strong>Technologies:</strong> Python · NumPy · ROS · RViz · PD Control</p></article><article class="post" id="fpga"><header><div class="title"><h2>Digital System Design with FPGA</h2><p>UW Coursework · Sep 2026 – Present</p></div></header><p>Implemented combinational and sequential logic on a Terasic DE1-SoC, including a binary search circuit using on-chip RAM and an ASMD. Used Quartus Prime for synthesis and programming and ModelSim for RTL simulation and waveform analysis.</p><p class="project-tags"><strong>Technologies:</strong> Verilog · SystemVerilog · RTL · DE1-SoC · Quartus · ModelSim</p></article><article class="post" id="cnc-plotter"><header><div class="title"><h2>Intelligent CNC Plotter Machine</h2><p>Summer Practical Learning Program · Jul 2025 – Aug 2025</p></div></header><div class="project-photo"><img alt="Intelligent CNC Plotter Machine" loading="lazy" src="images/cnc-plotter.jpg"/></div><p>Redesigned a lead-screw support as a bolt-fastened two-piece structure for non-destructive disassembly and easier adjustments. Integrated stepper motors and A4988 drivers with Arduino-based GRBL control. Collaborated on evaluating image-to-anime models before selecting the Gemini API.</p><p class="project-tags"><strong>Technologies:</strong> Python · SolidWorks · Arduino UNO · GRBL · G-code · A4988</p><footer><ul class="actions"><li><a class="button" href="https://github.com/Aynslielin/Intelligent-CNC-Plotter-Machine">GitHub Repository</a></li></ul></footer></article><article class="post" id="ai-doorbell"><header><div class="title"><h2>Artificial Intelligence Doorbell</h2><p>Undergraduate Coursework · Feb 2024 – Jun 2024</p></div></header><div class="project-photo"><img alt="Artificial Intelligence Doorbell" loading="lazy" src="images/ai-doorbell.jpg"/></div><p>Configured RTSP streaming on an AMB82-mini alongside existing face-recognition functionality. Integrated detected-face image transfer with Google Apps Script and Google Drive, and automated LINE notifications using IFTTT.</p><p class="project-tags"><strong>Technologies:</strong> C · AMB82-mini · Arduino IDE · RTSP · Google Apps Script · IFTTT</p><footer><ul class="actions"><li><a class="button" href="https://github.com/Aynslielin/Artificial-Intelligence-Doorbell">GitHub Repository</a></li></ul></footer></article><article class="post" id="mobile-robot"><header><div class="title"><h2>Omnidirectional Mobile Robot</h2><p>Additional Engineering Project</p></div></header><div class="project-photo"><img alt="Omnidirectional Mobile Robot" loading="lazy" src="images/mobile-robot.jpg"/></div><p>Developed a smartphone-controlled omnidirectional mobile platform using an Arduino Mega, Bluetooth communication and PWM motor control. Mecanum wheels enable motion in multiple directions.</p><p class="project-tags"><strong>Technologies:</strong> Arduino Mega · UART · PWM · Bluetooth · Mecanum Wheels</p><footer><ul class="actions"><li><a class="button" href="https://github.com/Aynslielin/Omnidirectional-Mobile-Robot-Platform">GitHub Repository</a></li></ul></footer></article></div>
+<!-- Sidebar -->
+<section id="sidebar">
+<section id="intro"><img alt="Portrait of Aynslie Lin" class="profile-photo" src="images/profile.jpg"/>
+<!-- Add profile photo here after uploading images/profile.jpg -->
+<header>
+<h2>Aynslie Lin</h2>
+<p>M.S. Electrical &amp; Computer Engineering<br/>University of Washington<br/>Seattle, WA</p>
+</header>
+</section>
+<section class="blurb" id="about">
+<h2>About Me</h2>
+<p>I am a master’s student in Electrical and Computer Engineering at the University of Washington, with a bachelor’s degree in Electrical Engineering from National Taiwan Ocean University. My interests lie at the intersection of robotics, embedded systems, digital hardware design, and motion control. I enjoy translating engineering concepts into functional systems through design, implementation, testing, and iterative improvement.</p>
+<h2>Technical Interests</h2>
+<ul>
+<li>Robotics Hardware</li>
+<li>Embedded Systems</li>
+<li>Mechatronics</li>
+<li>Sensors and Motion Control</li>
+<li>Hardware Integration and Testing</li>
+<li>FPGA and Digital Hardware Design</li></ul>
+</section><section id="education"><h2>Education</h2><p><strong>University of Washington</strong><br/>M.S. in Electrical and Computer Engineering<br/>Expected June 2028 · Seattle, WA</p><p><strong>National Taiwan Ocean University</strong><br/>B.S. in Electrical Engineering<br/>June 2026 · GPA: 3.6</p></section><section id="skills"><h2>Technical Skills</h2><p><strong>Programming</strong><br/>C/C++, Python, MATLAB, SystemVerilog</p><p><strong>Embedded Systems</strong><br/>Arduino, ARM Cortex-M4F, UART, SPI, PWM, GPIO, ADC</p><p><strong>Hardware &amp; Design</strong><br/>SolidWorks, Oscilloscope, OrCAD, PSpice</p><p><strong>Tools &amp; Frameworks</strong><br/>Linux, Git, Quartus, ModelSim, ROS, OpenCV, YOLOv8, GRBL</p></section>
+<section>
+<h2>Selected Projects</h2>
+<ul class="posts"><li><article><header><h3><a href="#dining-robot">Autonomous Dining Service Robot</a></h3></header></article></li><li><article><header><h3><a href="#self-driving-car">The Self-Driving Car</a></h3></header></article></li><li><article><header><h3><a href="#fpga">Digital System Design with FPGA</a></h3></header></article></li><li><article><header><h3><a href="#cnc-plotter">Intelligent CNC Plotter Machine</a></h3></header></article></li><li><article><header><h3><a href="#ai-doorbell">Artificial Intelligence Doorbell</a></h3></header></article></li><li><article><header><h3><a href="#mobile-robot">Omnidirectional Mobile Robot</a></h3></header></article></li></ul>
+</section>
+<section id="footer">
+<h2 id="contact">Connect</h2>
+<ul class="icons">
+<li><a class="icon brands fa-github" href="https://github.com/Aynslielin"><span class="label">GitHub</span></a></li>
+<li><a class="icon brands fa-linkedin" href="https://linkedin.com/in/hsin-wei-lin"><span class="label">LinkedIn</span></a></li>
+</ul>
+<p class="copyright">© 2026 Aynslie Lin. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
+</section>
+</section>
 </div>
 <!-- Scripts -->
 <script src="assets/js/jquery.min.js"></script>
