@@ -34,12 +34,10 @@ function Home() {
       </section>
       <section className="research">
         <div className="wrap">
-          <small>Funded research　 /　 2025–26</small>
-          <h2>Getting the gripper to the plate</h2>
+          <small>Undergraduate Research, funded by National Science and Technology Council　 /　 2025–26</small>
+          <h2>Autonomous Dining Service Robot</h2>
           <p>
-            Extending the robot’s arm made the chassis unstable. I fixed the
-            gripper to the frame and used visual feedback to move the entire
-            robot into position.
+            Designed a small-scale robot that scans for plates, distinguishes empty plates from those holding food, and delivers a plate to designated table in a simulated restaurant.
           </p>
           <a href={projects[0].link}>Read the research story →</a>
         </div>
