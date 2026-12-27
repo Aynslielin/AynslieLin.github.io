@@ -1,0 +1,293 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font:
+    16px/1.6 "Work Sans",
+    sans-serif;
+  color: #102846;
+}
+main {
+  background: linear-gradient(155deg, #fff 10%, #edf5ff 60%, white) top/100%
+    760px no-repeat;
+}
+.wrap {
+  width: min(1120px, 90%);
+  margin: auto;
+}
+a,
+button {
+  color: inherit;
+  text-decoration: none;
+  font-weight: 600;
+}
+a:hover {
+  color: #3170c4;
+}
+nav,
+.brand,
+.actions,
+.filters {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+nav {
+  padding: 20px 0;
+}
+.brand {
+  margin-right: auto;
+  gap: 12px;
+  font-size: 21px;
+}
+b,
+.btn {
+  background: #12396a;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 7px;
+}
+b {
+  padding: 6px 10px;
+  border-radius: 50%;
+  font-size: 18px;
+}
+.btn:hover {
+  background: #23518c;
+  color: white;
+}
+.hero,
+.split {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  gap: 8%;
+  padding: 65px 0 95px;
+}
+.hero img {
+  width: 100%;
+  max-height: 510px;
+  object-fit: cover;
+  object-position: 50% 28%;
+  border-radius: 22px;
+  box-shadow: 16px 16px #c9dbf2;
+}
+h1,
+h2,
+h3 {
+  line-height: 1.1;
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  margin: 18px 0;
+}
+h1 {
+  font-size: clamp(54px, 7vw, 92px);
+}
+span,
+small,
+strong {
+  color: #25598e;
+}
+small {
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+p,
+figcaption {
+  color: #465b72;
+}
+p {
+  margin: 10px 0 20px;
+}
+.hero p,
+article p,
+.research p {
+  font-size: 19px;
+}
+.actions {
+  margin: 30px 0;
+}
+h2 {
+  font-size: clamp(32px, 4vw, 48px);
+}
+h3 {
+  font-size: 23px;
+}
+#projects {
+  padding: 65px 0 100px;
+}
+.filters {
+  gap: 8px;
+  margin: 30px 0;
+}
+button {
+  font: inherit;
+  font-size: 14px;
+  border: 1px solid #cfdcec;
+  background: white;
+  padding: 8px 15px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+button[aria-pressed="true"] {
+  color: white;
+  background: #12396a;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+.card {
+  overflow: hidden;
+  border-radius: 14px;
+  border: 1px solid #dae4ef;
+  display: flex;
+  flex-direction: column;
+  background: white;
+  transition: 0.2s;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 30px #13325518;
+}
+.card img {
+  width: 100%;
+  aspect-ratio: 1.55;
+  object-fit: cover;
+}
+.card div {
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.card p {
+  font-weight: 400;
+  font-size: 15px;
+}
+.card strong {
+  margin-top: auto;
+}
+.research,
+footer {
+  background: #102946;
+  color: white;
+  padding: 70px 0;
+}
+.research p,
+footer p,
+.research small {
+  color: #c8d9ee;
+  max-width: 720px;
+}
+.research a,
+footer a {
+  color: white;
+  border-bottom: 1px solid #8bbdf9;
+}
+.split {
+  align-items: start;
+  padding: 95px 0;
+}
+.split h3 {
+  margin: 26px 0 4px;
+}
+article {
+  max-width: 820px;
+  width: 90%;
+  margin: auto;
+  padding: 50px 0 100px;
+}
+.meta {
+  margin-top: 55px;
+}
+article h1 {
+  font-size: clamp(38px, 6vw, 68px);
+}
+article h2 {
+  font-size: 32px;
+}
+article img {
+  width: 100%;
+  max-height: 630px;
+  object-fit: contain;
+  background: #f2f6fb;
+  border-radius: 10px;
+}
+article section {
+  margin: 55px 0;
+}
+figure {
+  margin: 20px 0;
+}
+figcaption {
+  text-align: center;
+  font-size: 14px;
+}
+footer p {
+  font-size: 13px;
+}
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .hero,
+  .split {
+    gap: 35px;
+  }
+  .hero p {
+    font-size: 17px;
+  }
+}
+@media (max-width: 700px) {
+  .hero,
+  .split,
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .hero {
+    padding: 38px 0 55px;
+    gap: 10px;
+  }
+  .hero img {
+    width: 96%;
+    max-height: 390px;
+  }
+  .brand {
+    font-size: 0;
+    gap: 0;
+  }
+  nav {
+    gap: 13px;
+    font-size: 14px;
+  }
+  .btn {
+    padding: 10px 13px;
+  }
+  b {
+    font-size: 14px;
+  }
+  .filters {
+    gap: 6px;
+  }
+  .actions {
+    gap: 16px;
+  }
+  small {
+    font-size: 10px;
+  }
+  .split {
+    padding: 50px 0;
+  }
+  h3 {
+    font-size: 22px;
+  }
+  .card img {
+    aspect-ratio: 1.5;
+  }
+}
