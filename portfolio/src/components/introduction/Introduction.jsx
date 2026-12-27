@@ -5,9 +5,9 @@ export default function Introduction() {
       <div>
         <small>Seattle, WA　 /　 Electrical & Computer Engineering</small>
         <h1>
-          Hi, I’m
+          Hello, I’m
           <br />
-          Aynslie Lin<span>.</span>
+          Hsin-Wei (Aynslie) Lin<span>.</span>
         </h1>
         <p>
           I’m an ECE master’s student at the University of Washington. I build
