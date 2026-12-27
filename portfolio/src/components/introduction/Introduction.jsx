@@ -7,7 +7,7 @@ export default function Introduction() {
         <h1>
           Hello, I’m
           <br />
-          Hsin-Wei (Aynslie) Lin<span>.</span>
+          Aynslie Lin<span>.</span>
         </h1>
         <p>
           I’m an ECE master’s student at the University of Washington. I build
