@@ -115,7 +115,7 @@ function Detail({ p }) {
           <p>{s}</p>
           {img && (
             <figure>
-              <img src={photo(img)} alt={cap} />
+              <a href={photo(img)} target="_blank" rel="noopener noreferrer" title="Open full-size image"><img loading="lazy" src={photo(img)} alt={cap} /></a>
               <figcaption>{cap}</figcaption>
             </figure>
           )}

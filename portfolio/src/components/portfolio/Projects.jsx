@@ -1,6 +1,6 @@
 import React from "react";
 export const photo = (n) =>
-  "/media/" + n + (["car", "fpga", "bell"].includes(n) ? ".svg" : ".jpg");
+  "/media/" + n + (n.endsWith(".png") ? "" : ["car", "fpga", "bell"].includes(n) ? ".svg" : ".jpg");
 export default function Projects({ data: p }) {
   return (
     <a className="card" href={p.link}>
